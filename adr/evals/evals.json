@@ -1,0 +1,18 @@
+[
+    {"query": "Create an ADR for the new notification system", "should_trigger": true},
+    {"query": "Prepare an architecture decision record for migrating to microservices", "should_trigger": true},
+    {"query": "Transform this PRD into an ADR with diagrams and an implementation plan", "should_trigger": true},
+    {"query": "I need an ADR for adding caching to the REST API layer", "should_trigger": true},
+    {"query": "Design the architecture for real-time updates and produce an ADR", "should_trigger": true},
+    {"query": "Analyze the data flow for the access control system and prepare an ADR", "should_trigger": true},
+    {"query": "Create an architecture decision record for the new payment processing module", "should_trigger": true},
+    {"query": "Build an ADR for replacing the legacy search with Elasticsearch", "should_trigger": true},
+    {"query": "Write unit tests for UserService", "should_trigger": false},
+    {"query": "Review my pull request", "should_trigger": false},
+    {"query": "Investigate how caching works in the main module", "should_trigger": false},
+    {"query": "Create a new REST controller for the orders module", "should_trigger": false},
+    {"query": "Break this feature task into subtasks of 30 minutes each", "should_trigger": false},
+    {"query": "Fix the login bug on the mobile app", "should_trigger": false},
+    {"query": "Add documentation to the getList method in TaskProvider", "should_trigger": false},
+    {"query": "Reflect on the sprint results", "should_trigger": false}
+]

@@ -1,0 +1,18 @@
+[
+    {"query": "Let's reflect on what we did", "should_trigger": true},
+    {"query": "Retrospective on the task", "should_trigger": true},
+    {"query": "What lessons can we extract?", "should_trigger": true},
+    {"query": "What worked and what didn't?", "should_trigger": true},
+    {"query": "Lessons learned from this session", "should_trigger": true},
+    {"query": "Let's wrap up and extract patterns from this task", "should_trigger": true},
+    {"query": "What did we learn from this? Any takeaways?", "should_trigger": true},
+    {"query": "Analyze how we approached this task and what conclusions we can draw", "should_trigger": true},
+    {"query": "Analyze the UserService class", "should_trigger": false},
+    {"query": "Review PR #123", "should_trigger": false},
+    {"query": "Write tests for the auth module", "should_trigger": false},
+    {"query": "Create a skill for code review", "should_trigger": false},
+    {"query": "Explain how message sending works in the chat", "should_trigger": false},
+    {"query": "Improve this code's performance", "should_trigger": false},
+    {"query": "What can be improved in this code?", "should_trigger": false},
+    {"query": "Analyze this pull request", "should_trigger": false}
+]

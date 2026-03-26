@@ -1,0 +1,17 @@
+[
+    {"query": "/develop-feature PRD.md — implement the new booking calendar feature", "should_trigger": true},
+    {"query": "/develop-feature .ai/develop-feature-context/TASK-2026-03-15-auth-flow/ execute phase 2", "should_trigger": true},
+    {"query": "/develop-feature Here's the PRD for the notification system redesign", "should_trigger": true},
+    {"query": "Start developing a new feature for the auth module", "should_trigger": false},
+    {"query": "Implement the markdown converter feature from the PRD", "should_trigger": false},
+    {"query": "Develop a new feature for the tasks module", "should_trigger": false},
+    {"query": "Create an ADR for the V2 API migration task", "should_trigger": false},
+    {"query": "Run the tests for the payments module", "should_trigger": false},
+    {"query": "Deploy the latest build to staging", "should_trigger": false},
+    {"query": "Review PR #1234", "should_trigger": false},
+    {"query": "Break down the task into subtasks", "should_trigger": false},
+    {"query": "Fix the bug in the login form", "should_trigger": false},
+    {"query": "Refactor the MessageParser class", "should_trigger": false},
+    {"query": "Show me the test coverage report", "should_trigger": false},
+    {"query": "What is the architecture of the auth module?", "should_trigger": false}
+]

@@ -1,0 +1,4 @@
+interface:
+  display_name: "ADR"
+  short_description: "Transform PRD into ADR"
+  default_prompt: "Use $adr to transform a PRD and optional attachments into an Architecture Decision Record based on deep codebase research."
